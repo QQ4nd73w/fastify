@@ -1,0 +1,12 @@
+﻿{
+  "name": "fastify-api-server",
+  "version": "1.0.0",
+  "description": "Fastify server with root page and API endpoint",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "fastify": "^4.29.0"
+  }
+}
