@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "fastify-api-server",
   "version": "1.0.0",
   "description": "Fastify server with root page and API endpoint",
@@ -7,6 +7,10 @@
     "start": "node server.js"
   },
   "dependencies": {
-    "fastify": "^4.29.0"
+    "@fastify/formbody": "^7.4.0",
+    "@fastify/static": "^7.0.4",
+    "@fastify/view": "^9.1.0",
+    "fastify": "^4.29.0",
+    "pug": "^3.0.4"
   }
 }

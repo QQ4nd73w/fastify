@@ -1,0 +1,21 @@
+extends layout
+
+block content
+  section.card
+    p.eyebrow Fastify + Pug
+    h1 Создание пользователя
+    p.description Заполните форму, чтобы отправить POST-запрос на сервер и добавить нового пользователя в массив.
+
+    if error
+      p.form-error= error
+
+    form.user-form(action="/users" method="POST")
+      label(for="name") Имя
+      input#name(type="text" name="name" value=formData.name required)
+
+      label(for="email") Email
+      input#email(type="email" name="email" value=formData.email required)
+
+      div.actions
+        button.button(type="submit") Сохранить пользователя
+        a.link(href="/users") Вернуться к списку
